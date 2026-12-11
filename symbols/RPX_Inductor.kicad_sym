@@ -3789,7 +3789,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" "LCSC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3800,7 +3800,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "963-NRS5020T100MMGJ "
+		(property "Supplier Part Number 1" "C222919"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

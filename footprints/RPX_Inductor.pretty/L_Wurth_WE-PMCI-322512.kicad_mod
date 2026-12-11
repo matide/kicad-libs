@@ -124,7 +124,7 @@
 		(uuid "cedb18dc-6d28-4570-9839-47558d8dada2")
 	)
 	(embedded_fonts no)
-	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor/L_Wurth_WE-PMCI-322512.step"
+	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor.3dshapes/L_Wurth_WE-PMCI-322512.step"
 		(offset
 			(xyz 0 0 0)
 		)

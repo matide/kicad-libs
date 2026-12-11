@@ -162,7 +162,7 @@
 		(uuid "ef536099-a2bc-4645-b7fd-fb6c3e07f94f")
 	)
 	(embedded_fonts no)
-	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor/L_Wurth_WE-LQSH-2010.step"
+	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor.3dshapes/L_Wurth_WE-LQSH-2010.step"
 		(offset
 			(xyz 0 0 0)
 		)

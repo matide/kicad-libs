@@ -105,7 +105,7 @@
 		(uuid "8db7955e-c898-4012-85e9-718104319432")
 	)
 	(embedded_fonts no)
-	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor/AIUR-06-221K.STEP"
+	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor.3dshapes/AIUR-06-221K.STEP"
 		(offset
 			(xyz 0 0 0)
 		)

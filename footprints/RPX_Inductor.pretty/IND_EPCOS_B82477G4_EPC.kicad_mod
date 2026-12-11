@@ -354,7 +354,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor/IND_EPCOS_B82477G4_EPC.step"
+	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor.3dshapes/IND_EPCOS_B82477G4_EPC.step"
 		(offset
 			(xyz 0 0 0)
 		)

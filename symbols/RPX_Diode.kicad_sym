@@ -2376,7 +2376,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Digikey"
+		(property "Supplier 1" "LCSC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2387,7 +2387,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "1727-7481-1-ND"
+		(property "Supplier Part Number 1" "C552920"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

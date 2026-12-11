@@ -192,7 +192,7 @@
 		(uuid "4c94cb0b-3b51-442f-8ef8-b1eb71525863")
 	)
 	(embedded_fonts no)
-	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor/NRS5020T100MMGJ.stp"
+	(model "${RUPIDEX_3DMODEL_DIR}/RPX_Inductor.3dshapes/NRS5020T100MMGJ.stp"
 		(offset
 			(xyz -0.08 0 0)
 		)
